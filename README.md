@@ -88,9 +88,8 @@ python -m pip install jupyterlab pandas numpy openpyxl matplotlib statsmodels
 python -m jupyterlab
 ```
 
-1. To reproduce the cleaning, open `clean_amusement_park_data.ipynb` and run the cells in order. **The final export cell replaces the cleaned Excel and CSV files.** Skip it to inspect the results without rewriting them.
-2. Open `V2/ABC_v2.ipynb`. The notebook reads both Excel files by filename. If the kernel starts in `V2`, run `%cd ..` once in a temporary first cell to switch to the repository root.
-3. Run the analysis cells in order. Confirm the reconciliation reports 70,523 records, 406,982 admissions and 763,242,600 in ticket revenue.
+1. Open `ABC.ipynb`. The notebook reads both Excel files by filename. Once in a temporary first cell to switch to the repository root.
+2. Run the analysis cells in order. Confirm the reconciliation reports 70,523 records, 406,982 admissions and 763,242,600 in ticket revenue.
 
 The dashboard and presentation are separate deliverables. Running the analysis notebook does not refresh them automatically.
 
